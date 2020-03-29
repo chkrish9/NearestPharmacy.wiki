@@ -60,17 +60,43 @@ Package.json contains all the dependencies of the application and details of the
 
 ![getNearestPharmacy](https://github.com/chkrish9/NearestPharmacy/blob/master/docs_images/modules_getPharmacy_method.PNG) 
 
+`getNearestPharmacy` router act as a controller in MVC. It will take the inputs. It will validate the input by calling `validateInputs` method. if the inputs are valid then it will send them to model else it will send the response with status 400 and validation message. Once we got the result, check for error. If there is an error send the response with status 500 and message "Something went wrong. Please contact the system administrator." if there is no error send the response with message total number of records fetched and records.  
+
 ### Modules validation method.
 
 ![Validation method](https://github.com/chkrish9/NearestPharmacy/blob/master/docs_images/modules_validation_method.PNG)
+
+`validateInputs` method validate the inputs. it will check for the following.
+
+- The inputs are empty. if empty it will throw an error message: "Latitude and Longitude should not be empty.".
+- The inputs are number. if not number it will throw an error message: "Latitude and Longitude should be numbers.".
+- The Latitude must be between -90 to 90. if not in the range it will throw an error message: "Please enter a valid latitude.".
+- The Longitude must be between -180 to 180. if not in the range it will throw an error message: "Please enter a valid longitude.".  
+ 
 
 ### Models getNearestPharmacy method.
 
 ![getNearestPharmacy](https://github.com/chkrish9/NearestPharmacy/blob/master/docs_images/models_getpharmacy_method.PNG)
 
+- `getNearestPharmacy` will read the data from the CSV file and convert it to an array of JSON objects.
+- Then, it will iterate to the array and calculate the distance between the user location and pharmacy by call the method `distance`.
+- After it calculates the distance, the distance value is added as a new property to that particular object.
+- At the same time, the address, city, state, and zip are concatenated and updated to address property.  
+- Then, we are sorting the JSON array by distance and fetch the name, address, and distance properties and send them to callback method.
+
 ### Models distance method.
 
 ![Distance](https://github.com/chkrish9/NearestPharmacy/blob/master/docs_images/models_distance_method.PNG)
+
+- First, it will convert both the latitudes from degrees to the radius.
+- Then, it will find the difference between both the longitudes.
+- After that, it will convert the difference of degrees to the radius.
+- Then, it will find the distance by using the below formula.
+ ```
+var dist = Math.sin(radiusOfuserLat) * Math.sin(radiusOpharmacyLat) +
+            Math.cos(radiusOfuserLat) * Math.cos(radiusOpharmacyLat) * Math.cos(radtheta);
+```
+- Next, convert the distance from radius to degress. After that, the degress are converted to miles.
 
 ### Unit test case 1.
 
