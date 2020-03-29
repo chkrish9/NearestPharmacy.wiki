@@ -1,10 +1,11 @@
-# Demo for the nearest pharmacy.
-### `Input`
-- Latitude.
-- Longitude.
+# Demo for the Nearest pharmacy.
 
 ### `Url`
 - http://localhost:3000/pharmacy/getNearestPharmacy/latitude/longitude
+
+### `Input`
+- Latitude.
+- Longitude.
 
 ### `Output`
 
