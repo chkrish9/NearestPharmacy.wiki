@@ -148,6 +148,10 @@ Used for any server error.
 
 Used for any bad inputs.
 
+**404**
+
+Used for bad URLs.
+
 **200**
 
 Used for success.
