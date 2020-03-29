@@ -15,3 +15,7 @@
 - [Demo](https://github.com/chkrish9/NearestPharmacy/wiki/Demo)
 
 ### Refernces.
+
+* https://firstclassjs.com/how-to-convert-csv-to-json-in-node-js/
+* https://www.geodatasource.com/developers/javascript
+* https://stackoverflow.com/questions/7780981/how-to-validate-latitude-and-longitude
