@@ -18,3 +18,7 @@
 # Output using Browser.
 ![Browser output](https://github.com/chkrish9/NearestPharmacy/blob/master/docs_images/browser_output.PNG)
 
+### `Unit Test case`
+
+![Unit test cases](https://github.com/chkrish9/NearestPharmacy/blob/master/docs_images/demo_Test.PNG)
+
