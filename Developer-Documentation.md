@@ -102,18 +102,52 @@ var dist = Math.sin(radiusOfuserLat) * Math.sin(radiusOpharmacyLat) +
 
 ![Test case 1](https://github.com/chkrish9/NearestPharmacy/blob/master/docs_images/test_success_case.PNG)
 
+- Tested for the success case by sending valid inputs.
+- Check the response code.
+- Check the response data property is an array.
+- Check the length of the array.
+
 ### Unit test case 2.
 
 ![Test case 2](https://github.com/chkrish9/NearestPharmacy/blob/master/docs_images/test_failure_case_400_1.PNG)
+
+- Tested for failure case by sending string as input.
+- Check the response code.
+- Check the message.
 
 ### Unit test case 3.
 
 ![Test case 3](https://github.com/chkrish9/NearestPharmacy/blob/master/docs_images/test_failure_case_400_2.PNG)
 
+- Tested for failure case by sending invalid longitude.
+- Check the response code.
+- Check the message.
+
 ### Unit test case 4.
 
 ![Test case 4](https://github.com/chkrish9/NearestPharmacy/blob/master/docs_images/test_failure_case_400_3.PNG)
 
+- Tested for failure case by sending invalid latitude.
+- Check the response code.
+- Check the message.
+
 ### Unit test case 5.
 
 ![Test case 5](https://github.com/chkrish9/NearestPharmacy/blob/master/docs_images/test_failure_case_404.PNG)
+
+- Tested for failure case by sending the wrong URL.
+- Check the response code.
+
+## Response status codes
+
+**500**
+
+Used for any server error.
+
+**400**
+
+Used for any bad inputs.
+
+**200**
+
+Used for success.
