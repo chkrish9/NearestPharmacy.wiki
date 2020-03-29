@@ -10,6 +10,8 @@
 
 ![System Arch](https://github.com/chkrish9/NearestPharmacy/blob/master/docs_images/system_arch.png)
 
+Users request the API with Browser or Postman or Advanced rest-client. The node server process the request and send the response back to the user.
+
 ### Softwares Required.
 
 * Nodejs.
